@@ -8,7 +8,7 @@
 
 <sub>**Retention** at the top, then the two tabs: recorded SSH sessions and Operate chats.</sub>
 
-Counted from when they ended, items move to the Archive after **X** days (default 1) and are **deleted** after **Y** days (default 30), recording file included. Search the archive (the recorded output too), filter by host, group, date and *keep*, replay a session or read a chat, delete in bulk, or mark items **keep**: an item marked keep is never deleted.
+Counted from when they ended, items move to the Archive after **X** days (default 1) and are **deleted** after **Y** days (default 30), recording file included. Search the archive (the recorded output too), filter by host, group, date and “keep”, replay a session or read a chat, delete in bulk, or mark items **keep**: an item marked keep is never deleted.
 
 ---
 

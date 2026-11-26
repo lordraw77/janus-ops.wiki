@@ -15,7 +15,7 @@ Pick an open problem and press **Diagnose**. The model receives the inventory en
 - **Generate code for a node (IaC)** writes an Ansible playbook, a Compose file or a shell script from the host's inventory and metrics. The result is text to read and edit: nothing is run or deployed from there.
 - Past diagnoses of a problem are kept and can be reopened.
 
-> ⚠️ **Warning** — The data is sent to the AI endpoint you configured. Use a local engine (Ollama, vLLM) if it must not leave your network. Operational tools (restart a service, power a VM, run a command) are off unless an administrator turns them on in **Settings → AI models & tools** and the environment is not set to *action plan only*.
+> ⚠️ **Warning** — The data is sent to the AI endpoint you configured. Use a local engine (Ollama, vLLM) if it must not leave your network. Operational tools (restart a service, power a VM, run a command) are off unless an administrator turns them on in **Settings → AI models & tools** and the environment is not set to “action plan only”.
 
 ---
 
